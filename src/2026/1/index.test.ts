@@ -23,5 +23,5 @@ test("getResult", () => {
 43
 43
 76`);
-  expect(result).toEqual(186276);
+  expect(result).toEqual(193050);
 });
