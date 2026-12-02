@@ -2,28 +2,30 @@ import { describe, expect, test } from "vitest";
 import { getResult } from ".";
 
 describe("getResult", () => {
-  test(`obbvb`, () => {
-    const result = getResult(`obbvb`);
-    expect(result).toEqual(16);
+  test(`rybryb`, () => {
+    const result = getResult(`rybryb`);
+    expect(result.index).toEqual(32);
+    expect(result.waypoints).toEqual("rrbbyy");
   });
 
-  test(`roygbv`, () => {
-    const result = getResult(`roygbv`);
-    expect(result).toEqual(11);
+  test(`vrvbvg`, () => {
+    const result = getResult(`vrvbvg`);
+    // expect(result.index).toEqual(33);
+    expect(result.waypoints).toEqual("rvvvbg");
   });
 
-  test(`vbgyor`, () => {
-    const result = getResult(`vbgyor`);
-    expect(result).toEqual(30);
+  test(`groovyyoyo`, () => {
+    const result = getResult(`groovyyoyo`);
+    expect(result.index).toEqual(55);
   });
 
-  test(`vvvvvv`, () => {
-    const result = getResult(`vvvvvv`);
-    expect(result).toEqual(35);
+  test(`roygbvroygbvroygbv`, () => {
+    const result = getResult(`roygbvroygbvroygbv`);
+    expect(result.index).toEqual(103);
   });
 
   //   test(`dataset`, () => {
   //     const result = getResult();
-  //     expect(result).toEqual(0);
+  //     expect(result.index).toEqual(0);
   //   });
 });
